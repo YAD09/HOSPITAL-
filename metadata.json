@@ -1,0 +1,6 @@
+{
+  "name": "QueueCare",
+  "description": "Smart Hospital & Clinic Queue Management SaaS with real-time digital tokens, multi-doctor queues, and mobile patient tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
